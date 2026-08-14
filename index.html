@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fiore Delicias · Pastelería artesanal</title>
+<meta name="description" content="Tortas y postres artesanales hechos a mano. Pedidos personalizados por WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="ambient" aria-hidden="true">
+  <div class="blob b1"></div>
+  <div class="blob b2"></div>
+  <div class="blob b3"></div>
+  <div class="blob b4"></div>
+  <div class="pearls" id="pearls"></div>
+</div>
+
+<header class="site-header" id="siteHeader">
+  <div class="container header-inner">
+    <a href="#top" class="logo"><span class="dot">✿</span> Fiore Delicias</a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#inicio">Inicio</a>
+      <a href="#creaciones">Creaciones</a>
+      <a href="#como-pedir">Cómo pedir</a>
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#pedido">Pedido</a>
+    </nav>
+    <div class="header-cta">
+      <a class="btn btn-primary btn-sm btn-sm-desktop" href="#pedido">Hacer pedido</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="container hero-inner">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">Pastelería artesanal</p>
+        <h1>Tortas hechas<br>con <em>cariño</em>,<br>a tu medida.</h1>
+        <p class="lead">Soy Fiorella, de Fiore Delicias. Diseño y horneo cada torta y postre a mano, pensando en el gusto y el momento de cada cliente.</p>
+        <div class="hero-ctas">
+          <a href="#pedido" class="btn btn-primary">Hacer un pedido</a>
+          <a href="#creaciones" class="btn btn-ghost">Ver creaciones</a>
+        </div>
+        <div class="hero-note">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 21s-7.5-4.6-10-9.3C.5 8 2.3 4.5 6 4c2-.3 3.7.7 6 3 2.3-2.3 4-3.3 6-3 3.7.5 5.5 4 4 7.7C19.5 16.4 12 21 12 21z" fill="currentColor"/></svg>
+          Pedidos personalizados por WhatsApp
+        </div>
+      </div>
+
+      <div class="hero-visual reveal reveal-delay-2">
+        <div class="hero-photo hp1"><img src="images/cake-pink-glitter.jpg" alt="Torta rosa con brillo" loading="lazy"></div>
+        <div class="hero-photo hp2"><img src="images/cake-tart.jpg" alt="Tarta de frutillas frescas" loading="lazy"></div>
+        <div class="hero-photo hp3"><img src="images/cake-tiramisu.jpg" alt="Torta estilo tiramisú" loading="lazy"></div>
+        <div class="hero-badge">
+          <span class="stars">★★★★★</span>
+          <span>
+            <span class="label">Hecho a mano</span>
+            <span class="title">100% artesanal</span>
+          </span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="scallop scallop-down" style="--sc: var(--beige-pale);"></div>
+
+  <!-- CREACIONES / GALLERY -->
+  <section class="section-pad bg-beige" id="creaciones">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Creaciones</p>
+        <h2>Cada torta cuenta<br>una historia distinta</h2>
+        <p>Una selección de tortas y postres que hice para cumpleaños, comuniones, eventos de empresa y festejos entre amigos.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item reveal"><img src="images/cake-pink-glitter.jpg" alt="Torta rosa con brillo" loading="lazy"></div>
+        <div class="gallery-item reveal reveal-delay-1"><img src="images/cake-bow.jpg" alt="Torta rosa con moño" loading="lazy"></div>
+        <div class="gallery-item reveal reveal-delay-2"><img src="images/cake-blue.jpg" alt="Torta azul con estrellas doradas" loading="lazy"></div>
+        <div class="gallery-item reveal reveal-delay-3"><img src="images/cake-choco-pearl.jpg" alt="Torta de chocolate con perlas blancas" loading="lazy"></div>
+        <div class="gallery-item reveal"><img src="images/cake-strawberry.jpg" alt="Torta de chocolate con frutillas frescas" loading="lazy"></div>
+        <div class="gallery-item reveal reveal-delay-1"><img src="images/cake-coco.jpg" alt="Torta de coco con azúcar impalpable" loading="lazy"></div>
+        <div class="gallery-item reveal reveal-delay-2"><img src="images/cake-comunion.jpg" alt="Torta blanca y verde para comunión" loading="lazy"></div>
+        <div class="gallery-item reveal reveal-delay-3"><img src="images/cake-tiramisu.jpg" alt="Torta estilo tiramisú con cacao" loading="lazy"></div>
+        <div class="gallery-item reveal"><img src="images/cake-tart.jpg" alt="Tarta de frutillas frescas en forma de flor" loading="lazy"></div>
+        <div class="gallery-item reveal reveal-delay-1"><img src="images/cake-corporate.jpg" alt="Torta personalizada con logo para evento de empresa" loading="lazy"></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="scallop scallop-up" style="--sc: var(--beige-pale);"></div>
+
+  <!-- COMO PEDIR -->
+  <section class="section-pad bg-cream" id="como-pedir">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Cómo pedir</p>
+        <h2>Encargar tu torta<br>es simple</h2>
+        <p>Tortas personalizadas y postres para cualquier ocasión. Así es el proceso, paso a paso.</p>
+      </div>
+      <div class="steps">
+        <div class="step-card reveal">
+          <p class="step-num">01</p>
+          <h3>Contame tu idea</h3>
+          <p>Escribime el motivo del pedido, el sabor y el estilo que tenés en mente. Cuantos más detalles, mejor.</p>
+        </div>
+        <div class="step-card reveal reveal-delay-1">
+          <p class="step-num">02</p>
+          <h3>Coordinamos todo</h3>
+          <p>Definimos tamaño, diseño, fecha y precio. Te confirmo la disponibilidad para el día que necesites.</p>
+        </div>
+        <div class="step-card reveal reveal-delay-2">
+          <p class="step-num">03</p>
+          <h3>Retirás o recibís tu pedido</h3>
+          <p>Coordinamos el lugar y el horario de entrega, listo para disfrutar en tu evento.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="scallop scallop-down" style="--sc: var(--pink-pale);"></div>
+
+  <!-- SOBRE MI -->
+  <section class="section-pad bg-pink" id="sobre-mi">
+    <div class="container about-inner">
+      <div class="about-photo reveal">
+        <img src="images/fiorella.jpg" alt="Fiorella sosteniendo una torta rosa hecha por ella" loading="lazy">
+      </div>
+      <div class="about-text reveal reveal-delay-1">
+        <p class="eyebrow">Sobre mí</p>
+        <h2>Sobre mí 🍰</h2>
+        <p>Soy Fiorella, tengo 19 años y me gusta mucho todo lo relacionado con la pastelería. Hace unos años empecé a hacer tortas y diferentes postres, primero como algo que me gustaba y de a poco fui aprendiendo cada vez más.</p>
+        <p>Me gusta probar recetas nuevas, decorar tortas y buscar que cada cosa quede linda y rica.</p>
+        <p>La pastelería es algo que disfruto mucho y que me gustaría seguir haciendo y creciendo con el tiempo. 🤍</p>
+        <p class="about-signature">— Fiorella</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="scallop scallop-up" style="--sc: var(--pink-pale);"></div>
+
+  <!-- PEDIDO -->
+  <section class="section-pad bg-cream" id="pedido">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Hacé tu pedido</p>
+        <h2>Contame qué<br>estás buscando</h2>
+        <p>Completá el formulario y tu pedido se envía directo a mi WhatsApp. Te respondo a la brevedad para coordinar todo.</p>
+      </div>
+
+      <div class="order-wrap">
+        <div class="order-info reveal">
+          <h3>Datos de contacto</h3>
+          <p>Tortas personalizadas, postres individuales y mesas dulces para cumpleaños, comuniones y eventos de empresa.</p>
+
+          <div class="info-row">
+            <div class="info-icon">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none"><path d="M12 21s-7.5-4.6-10-9.3C.5 8 2.3 4.5 6 4c2-.3 3.7.7 6 3 2.3-2.3 4-3.3 6-3 3.7.5 5.5 4 4 7.7C19.5 16.4 12 21 12 21z" fill="currentColor"/></svg>
+            </div>
+            <div>
+              <span class="label">WhatsApp</span>
+              <span class="value">+54 9 3416 36-0711</span>
+            </div>
+          </div>
+          <div class="info-row">
+            <div class="info-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor"/></svg>
+            </div>
+            <div>
+              <span class="label">Instagram</span>
+              <span class="value">@fiore.deliciass</span>
+            </div>
+          </div>
+          <div class="info-row">
+            <div class="info-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 22s8-7.2 8-13a8 8 0 10-16 0c0 5.8 8 13 8 13z" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="9" r="2.6" stroke="currentColor" stroke-width="1.8"/></svg>
+            </div>
+            <div>
+              <span class="label">Pedidos</span>
+              <span class="value">A coordinar con anticipación</span>
+            </div>
+          </div>
+        </div>
+
+        <form class="order-form reveal reveal-delay-1" id="orderForm">
+          <div class="form-grid">
+            <div class="field">
+              <label for="nombre">Tu nombre</label>
+              <input type="text" id="nombre" name="nombre" placeholder="¿Cómo te llamás?" required>
+            </div>
+            <div class="field">
+              <label for="tipo">Qué querés encargar</label>
+              <select id="tipo" name="tipo" required>
+                <option value="" disabled selected>Elegí una opción</option>
+                <option value="Torta personalizada">Torta personalizada</option>
+                <option value="Postres individuales">Postres individuales</option>
+                <option value="Mesa dulce / evento">Mesa dulce / evento</option>
+                <option value="Otro">Otro</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="fecha">Fecha para el pedido</label>
+              <input type="date" id="fecha" name="fecha">
+            </div>
+            <div class="field">
+              <label for="personas">Cantidad de porciones</label>
+              <input type="text" id="personas" name="personas" placeholder="Ej: 15 porciones">
+            </div>
+            <div class="field full">
+              <label for="detalle">Contame tu idea</label>
+              <textarea id="detalle" name="detalle" placeholder="Motivo, sabor, colores, estilo de decoración..." required></textarea>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary form-submit">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 21s-7.5-4.6-10-9.3C.5 8 2.3 4.5 6 4c2-.3 3.7.7 6 3 2.3-2.3 4-3.3 6-3 3.7.5 5.5 4 4 7.7C19.5 16.4 12 21 12 21z" fill="currentColor"/></svg>
+            Enviar pedido por WhatsApp
+          </button>
+          <p class="form-note">Al enviar, se abre WhatsApp con tu pedido ya redactado.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSTAGRAM STRIP -->
+  <section class="insta-strip bg-pink">
+    <div class="container">
+      <p class="eyebrow">Seguime</p>
+      <h2>Más fotos y novedades en Instagram</h2>
+      <a class="insta-btn" href="https://instagram.com/fiore.deliciass" target="_blank" rel="noopener">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="5.5" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.2" stroke="currentColor" stroke-width="1.8"/><circle cx="17.4" cy="6.6" r="1.15" fill="currentColor"/></svg>
+        @fiore.deliciass
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <div>
+        <p class="footer-logo">✿ Fiore Delicias</p>
+        <p>Tortas y postres artesanales, hechos a mano con dedicación en cada detalle. Pedidos personalizados para tu evento.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navegación</h4>
+        <a href="#inicio">Inicio</a>
+        <a href="#creaciones">Creaciones</a>
+        <a href="#como-pedir">Cómo pedir</a>
+        <a href="#sobre-mi">Sobre mí</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contacto</h4>
+        <a href="https://wa.me/5493416360711" target="_blank" rel="noopener">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M12 21s-7.5-4.6-10-9.3C.5 8 2.3 4.5 6 4c2-.3 3.7.7 6 3 2.3-2.3 4-3.3 6-3 3.7.5 5.5 4 4 7.7C19.5 16.4 12 21 12 21z" fill="currentColor"/></svg>
+          WhatsApp
+        </a>
+        <a href="https://instagram.com/fiore.deliciass" target="_blank" rel="noopener">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="5.5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4.2" stroke="currentColor" stroke-width="1.6"/></svg>
+          Instagram
+        </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Fiore Delicias. Hecho con 🤍</span>
+      <a href="#top">Volver arriba ↑</a>
+    </div>
+  </div>
+</footer>
+
+<a class="float-wa" href="https://wa.me/5493416360711" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M12 21s-7.5-4.6-10-9.3C.5 8 2.3 4.5 6 4c2-.3 3.7.7 6 3 2.3-2.3 4-3.3 6-3 3.7.5 5.5 4 4 7.7C19.5 16.4 12 21 12 21z" fill="#fff"/></svg>
+</a>
+
+<script src="script.js"></script>
+
+</body>
+</html>
